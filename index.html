@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Yiduo Wang studies economics at the University of Bonn. Find his research publications and contact information.">
+  <meta name="description" content="Yiduo Wang at the University of Bonn. Research interests include financial contracting and corporate finance.">
   <meta name="theme-color" content="#f8f6f0">
   <link rel="icon" href="data:,">
 <!-- Newsreader font license
@@ -212,10 +212,10 @@ nav a:hover {
 
 .intro {
   display: grid;
-  grid-template-columns: minmax(0, 1.13fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1.28fr) minmax(0, 1fr);
   gap: clamp(2.5rem, 6vw, 6.25rem);
   align-items: center;
-  padding-block: clamp(3.75rem, 7.5vw, 7.25rem);
+  padding-block: clamp(3rem, 5.5vw, 5.25rem);
 }
 
 .eyebrow {
@@ -241,9 +241,9 @@ h1, h2 {
 }
 
 h1 {
-  margin-block: 0.7rem 1.25rem;
-  font-size: clamp(3.35rem, 7.2vw, 6.4rem);
-  letter-spacing: -0.045em;
+  margin-block: 0.7rem 0.8rem;
+  font-size: clamp(2.5rem, 5vw, 4.35rem);
+  letter-spacing: -0.04em;
 }
 
 h2 {
@@ -258,12 +258,27 @@ h2 {
   line-height: 1.75;
 }
 
+.research-interests {
+  margin: 1.1rem 0 0;
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
+.research-interests dt {
+  color: var(--ink);
+  font-weight: 650;
+}
+
+.research-interests dd {
+  margin: 0;
+}
+
 .intro-links {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 0.75rem 1.4rem;
-  margin-top: 1.75rem;
+  margin-top: 1.35rem;
   font-size: 0.875rem;
   font-weight: 600;
 }
@@ -320,42 +335,22 @@ h2 {
   border-top: 1px solid var(--line);
 }
 
-.research-heading h2 {
-  margin-top: 0.45rem;
-}
-
-.publications {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.publication {
-  display: grid;
-  grid-template-columns: 3rem minmax(0, 1fr);
-  gap: 0.875rem;
-  padding-block: 1.35rem;
+.paper-group + .paper-group {
+  margin-top: 1.5rem;
+  padding-top: 1.4rem;
   border-top: 1px solid var(--line);
 }
 
-.publication:first-child {
-  padding-top: 0;
-  border-top: 0;
+.paper {
+  margin-top: 0.5rem;
 }
 
-.publication:last-child {
-  padding-bottom: 0;
+.paper + .paper {
+  margin-top: 1rem;
 }
 
-.publication time {
-  padding-top: 0.22rem;
-  color: var(--accent);
-  font-size: 0.8125rem;
-  font-weight: 650;
-  font-variant-numeric: tabular-nums;
-}
-
-.publication h3 {
+.paper-title {
+  margin: 0;
   font-family: var(--display);
   font-size: clamp(1.2rem, 1.92vw, 1.5rem);
   font-weight: 500;
@@ -363,15 +358,15 @@ h2 {
   overflow-wrap: anywhere;
 }
 
-.publication h3 a {
+.paper-title a {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   gap: 0.6rem;
   text-decoration: none;
 }
 
-.publication h3 a:hover span:first-child,
-.publication h3 a:focus-visible span:first-child {
+.paper-title a:hover span:first-child,
+.paper-title a:focus-visible span:first-child {
   text-decoration: underline;
   text-decoration-thickness: 1px;
 }
@@ -470,11 +465,6 @@ h2 {
   nav a {
     font-size: 0.8125rem;
   }
-
-  .publication {
-    grid-template-columns: 2.3rem minmax(0, 1fr);
-    gap: 0.65rem;
-  }
 }
 
 @media print {
@@ -496,7 +486,7 @@ h2 {
   }
 
   h1 {
-    font-size: 3.5rem;
+    font-size: 2.65rem;
   }
 
   h2 {
@@ -504,7 +494,7 @@ h2 {
     font-size: 2rem;
   }
 
-  .publication {
+  .paper {
     break-inside: avoid;
   }
 }
@@ -529,7 +519,11 @@ h2 {
       <div class="intro-copy">
         <p class="eyebrow"><a href="https://www.econ.uni-bonn.de/en">Economics <span aria-hidden="true">·</span> University of Bonn</a></p>
         <h1 id="name">Yiduo Wang</h1>
-        <p class="description">My published research examines how institutions and public policy shape firm behavior, with a focus on innovation, productivity, and environmental performance.</p>
+        <p class="description">I am interested in how optimal contracts affect firms’ liquidity allocation and how contract design and uncertainty about political institutions shape corporate governance.</p>
+        <dl class="research-interests">
+          <dt>Research interests</dt>
+          <dd>Financial contracting, corporate finance</dd>
+        </dl>
         <div class="intro-links">
           <a class="button" href="#research">View research <span aria-hidden="true">↓</span></a>
           <a class="text-link" href="https://orcid.org/0009-0002-2289-5995" rel="me">ORCID <span aria-hidden="true">↗</span></a>
@@ -546,52 +540,24 @@ h2 {
     </section>
 
     <section class="research" id="research" aria-labelledby="research-title">
-      <div class="research-heading">
-        <p class="eyebrow">Research</p>
-        <h2 id="research-title">Publications</h2>
-      </div>
-      <ul class="publications" role="list">
-        <li class="publication">
-          <time datetime="2026">2026</time>
-          <div>
-            <h3><a href="https://doi.org/10.1080/1540496X.2026.2726414"><span>Digital Innovation and Productivity Under Institutional Pressures: Evidence from Heavily Polluting Enterprises</span><span class="paper-arrow" aria-hidden="true">↗</span></a></h3>
-            <p class="authors">Miao Wang, <strong>Yiduo Wang</strong>, and Shouxun Wen</p>
-            <p class="journal"><cite>Emerging Markets Finance and Trade</cite></p>
-          </div>
-        </li>
-        <li class="publication">
-          <time datetime="2026">2026</time>
-          <div>
-            <h3><a href="https://doi.org/10.1080/00220388.2026.2671784"><span>Dishonest Corporate Social Responsibility Disclosure in Politically Connected Firms: Does anti-Corruption Make a Difference?</span><span class="paper-arrow" aria-hidden="true">↗</span></a></h3>
+      <h2 id="research-title">Research</h2>
+      <div class="research-papers">
+        <section class="paper-group" aria-labelledby="working-papers-title">
+          <h3 class="eyebrow" id="working-papers-title">Working Paper</h3>
+          <article class="paper">
+            <h4 class="paper-title">The Propagation of Shareholder Leverage Constraints through Supply Chains</h4>
+          </article>
+        </section>
+
+        <section class="paper-group" aria-labelledby="publications-title">
+          <h3 class="eyebrow" id="publications-title">Publication</h3>
+          <article class="paper">
+            <h4 class="paper-title"><a href="https://doi.org/10.1080/00220388.2026.2671784"><span>Dishonest Corporate Social Responsibility Disclosure in Politically Connected Firms: Does anti-Corruption Make a Difference?</span><span class="paper-arrow" aria-hidden="true">↗</span></a></h4>
             <p class="authors">Miao Wang, <strong>Yiduo Wang</strong>, Xi Cheng, and Chao Feng</p>
-            <p class="journal"><cite>The Journal of Development Studies</cite></p>
-          </div>
-        </li>
-        <li class="publication">
-          <time datetime="2025">2025</time>
-          <div>
-            <h3><a href="https://doi.org/10.1016/j.iref.2025.104473"><span>Artificial intelligence, institutional environment, and corporate green transformation: Evidence from China's resource-based sector</span><span class="paper-arrow" aria-hidden="true">↗</span></a></h3>
-            <p class="authors">Miao Wang, <strong>Yiduo Wang</strong>, and Chao Feng</p>
-            <p class="journal"><cite>International Review of Economics &amp; Finance</cite>, 103, 104473</p>
-          </div>
-        </li>
-        <li class="publication">
-          <time datetime="2025">2025</time>
-          <div>
-            <h3><a href="https://doi.org/10.1080/1540496X.2024.2446389"><span>The Impact of Fiscal Subsidies on New Energy Enterprises Sustainable Development Performance from the Climate Policy Uncertainty Perspective</span><span class="paper-arrow" aria-hidden="true">↗</span></a></h3>
-            <p class="authors">Miao Wang, <strong>Yiduo Wang</strong>, and Lei Lei</p>
-            <p class="journal"><cite>Emerging Markets Finance and Trade</cite>, 61(8), 2475–2489</p>
-          </div>
-        </li>
-        <li class="publication">
-          <time datetime="2024">2024</time>
-          <div>
-            <h3><a href="https://doi.org/10.1016/j.ribaf.2024.102495"><span>ESG performance and green innovation in new energy enterprises: Does institutional environment matter?</span><span class="paper-arrow" aria-hidden="true">↗</span></a></h3>
-            <p class="authors">Miao Wang, <strong>Yiduo Wang</strong>, and Shouxun Wen</p>
-            <p class="journal"><cite>Research in International Business and Finance</cite>, 71, 102495</p>
-          </div>
-        </li>
-      </ul>
+            <p class="journal"><cite>The Journal of Development Studies</cite>, <time datetime="2026">2026</time></p>
+          </article>
+        </section>
+      </div>
     </section>
 
     <section class="contact" id="contact" aria-labelledby="contact-title">
